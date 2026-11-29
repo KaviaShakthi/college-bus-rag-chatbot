@@ -1,0 +1,369 @@
+stop_name,locality,bus_number,bus_id,driver_name_fictional,driver_contact_placeholder,morning_pickup_time,evening_drop_time,bus_status,data_label
+Adambakkam,Adambakkam,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,07:04,17:18,Active,DEMO DATA
+Adyar,Adyar,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,07:14,17:28,Active,DEMO DATA
+Adyar,Adyar,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,07:26,17:14,Active,DEMO DATA
+Adyar,Adyar,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,07:12,17:30,Standby,DEMO DATA
+Adyar,Adyar,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,06:32,17:56,Active,DEMO DATA
+Adyar,Adyar,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,07:08,17:25,Under Maintenance,DEMO DATA
+Adyar Bus Depot,Adyar,BUS 17,CB-DEMO-017,H. Dhanapal,+91 00000 10017,07:00,18:00,Active,DEMO DATA
+Adyar Gandhi Nagar,Adyar,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,06:45,18:10,Active,DEMO DATA
+Adyar Signal,Adyar,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,06:58,17:30,Active,DEMO DATA
+Akkarai,Akkarai,BUS 14,CB-DEMO-014,L. Elumalai,+91 00000 10014,07:33,17:25,Active,DEMO DATA
+Akkarai,Akkarai,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,07:10,17:15,Active,DEMO DATA
+Ambattur,Ambattur,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,06:37,18:08,Active,DEMO DATA
+Ambattur Estate,Ambattur,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,05:55,18:45,Active,DEMO DATA
+Ambattur Industrial Estate,Ambattur,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,06:30,18:20,Active,DEMO DATA
+Ambattur OT,Ambattur,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,06:12,18:36,Active,DEMO DATA
+Aminjikarai,Aminjikarai,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,06:22,18:17,Under Maintenance,DEMO DATA
+Anna Nagar,Anna Nagar,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,06:25,18:23,Active,DEMO DATA
+Anna Nagar,Anna Nagar,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,06:51,17:53,Active,DEMO DATA
+Anna Nagar East,Anna Nagar,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,06:10,18:30,Under Maintenance,DEMO DATA
+Anna Nagar Roundtana,Anna Nagar,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,06:15,18:35,Active,DEMO DATA
+Anna Nagar West,Anna Nagar,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,06:44,18:04,Active,DEMO DATA
+Ashok Nagar,Ashok Nagar,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,06:52,17:51,Active,DEMO DATA
+Avadi,Avadi,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,06:09,18:40,Active,DEMO DATA
+Avadi Bus Depot,Avadi,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,06:00,18:50,Active,DEMO DATA
+Avadi Check Post,Avadi,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,06:00,19:05,Active,DEMO DATA
+Camp Road,Camp Road,BUS 01,CB-DEMO-001,R. Murugan,+91 00000 10001,07:08,17:34,Active,DEMO DATA
+Camp Road,Camp Road,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,07:16,17:31,Active,DEMO DATA
+Chengalpattu Bus Stand,Chengalpattu,BUS 23,CB-DEMO-023,M. Lakshmanan,+91 00000 10023,06:35,18:05,Active,DEMO DATA
+Chengalpattu Old Bus Stand,Chengalpattu,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,06:00,18:50,Route Under Review,DEMO DATA
+Chengalpattu Railway Junction,Chengalpattu,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,06:00,18:40,Standby,DEMO DATA
+Chromepet,Chromepet,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,06:57,17:52,Active,DEMO DATA
+Chromepet,Chromepet,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,06:59,17:30,Active,DEMO DATA
+Chromepet,Chromepet,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,06:54,18:02,Active,DEMO DATA
+Chromepet Bus Stand,Chromepet,BUS 02,CB-DEMO-002,S. Kumaravel,+91 00000 10002,06:45,18:05,Active,DEMO DATA
+Chromepet Nehru Nagar,Chromepet,BUS 38,CB-DEMO-038,I. Senthil Nathan,+91 00000 10038,06:45,18:05,Active,DEMO DATA
+Chromepet Railway Station,Chromepet,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,06:55,17:55,Active,DEMO DATA
+Egattur,Egattur,BUS 12,CB-DEMO-012,B. Manikandan,+91 00000 10012,07:50,16:38,Standby,DEMO DATA
+Egattur,Egattur,BUS 42,CB-DEMO-042,M. Tamilselvan,+91 00000 10042,08:00,16:47,Active,DEMO DATA
+Guduvanchery,Guduvanchery,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,06:45,17:55,Active,DEMO DATA
+Guduvanchery,Guduvanchery,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,06:42,18:04,Route Under Review,DEMO DATA
+Guduvanchery,Guduvanchery,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,06:30,18:06,Standby,DEMO DATA
+Guduvanchery Bus Stand,Guduvanchery,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,06:15,18:30,Active,DEMO DATA
+Guindy,Guindy,BUS 07,CB-DEMO-007,A. Sathish Kumar,+91 00000 10007,07:16,17:37,Active,DEMO DATA
+Guindy,Guindy,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,06:58,17:39,Active,DEMO DATA
+Guindy,Guindy,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,06:58,17:40,Active,DEMO DATA
+Guindy,Guindy,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,07:11,17:33,Active,DEMO DATA
+Guindy,Guindy,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,07:10,17:32,Active,DEMO DATA
+Guindy,Guindy,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,07:19,17:22,Active,DEMO DATA
+Guindy,Guindy,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,07:22,17:25,Active,DEMO DATA
+Guindy,Guindy,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,06:59,17:34,Route Under Review,DEMO DATA
+Guindy,Guindy,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,07:02,17:30,Active,DEMO DATA
+Guindy,Guindy,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,07:24,17:32,Active,DEMO DATA
+Guindy Metro,Guindy,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,06:15,18:45,Active,DEMO DATA
+Guindy Race Course,Guindy,BUS 06,CB-DEMO-006,V. Rajendran,+91 00000 10006,07:00,17:50,Active,DEMO DATA
+Hasthinapuram,Hasthinapuram,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,07:06,17:43,Active,DEMO DATA
+Indira Nagar,Indira Nagar,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,07:09,17:18,Active,DEMO DATA
+Indira Nagar,Indira Nagar,BUS 17,CB-DEMO-017,H. Dhanapal,+91 00000 10017,07:11,17:47,Active,DEMO DATA
+Injambakkam,Injambakkam,BUS 14,CB-DEMO-014,L. Elumalai,+91 00000 10014,07:46,17:10,Active,DEMO DATA
+Injambakkam,Injambakkam,BUS 16,CB-DEMO-016,E. Palanisamy,+91 00000 10016,07:19,17:12,Active,DEMO DATA
+Jamin Pallavaram,Pallavaram,BUS 34,CB-DEMO-034,G. Mohan Raj,+91 00000 10034,07:02,17:46,Active,DEMO DATA
+Kandanchavadi,Kandanchavadi,BUS 15,CB-DEMO-015,G. Thirumal,+91 00000 10015,07:15,17:14,Active,DEMO DATA
+Kandigai,Kandigai,BUS 19,CB-DEMO-019,I. Ismail Basha,+91 00000 10019,07:44,16:50,Standby,DEMO DATA
+Kandigai,Kandigai,BUS 21,CB-DEMO-021,S. Baskaran,+91 00000 10021,07:55,16:58,Under Maintenance,DEMO DATA
+Kandigai,Kandigai,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,07:38,16:55,Active,DEMO DATA
+Kandigai,Kandigai,BUS 38,CB-DEMO-038,I. Senthil Nathan,+91 00000 10038,07:49,16:54,Active,DEMO DATA
+Kandigai,Kandigai,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,07:59,16:49,Active,DEMO DATA
+Kandigai,Kandigai,BUS 41,CB-DEMO-041,K. Ramesh Babu,+91 00000 10041,07:46,16:56,Active,DEMO DATA
+Kandigai,Kandigai,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,07:30,16:59,Standby,DEMO DATA
+Karapakkam,Karapakkam,BUS 15,CB-DEMO-015,G. Thirumal,+91 00000 10015,07:35,16:52,Active,DEMO DATA
+Karapakkam,Karapakkam,BUS 17,CB-DEMO-017,H. Dhanapal,+91 00000 10017,07:46,17:09,Active,DEMO DATA
+Karapakkam,Karapakkam,BUS 34,CB-DEMO-034,G. Mohan Raj,+91 00000 10034,07:39,17:06,Active,DEMO DATA
+Karapakkam,Karapakkam,BUS 40,CB-DEMO-040,S. Vinoth Kumar,+91 00000 10040,07:30,16:55,Active,DEMO DATA
+Karapakkam,Karapakkam,BUS 42,CB-DEMO-042,M. Tamilselvan,+91 00000 10042,07:30,17:20,Active,DEMO DATA
+Kattankulathur,Kattankulathur,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,06:32,18:10,Active,DEMO DATA
+Kattupakkam,Kattupakkam,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,06:18,18:25,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 16,CB-DEMO-016,E. Palanisamy,+91 00000 10016,07:57,16:29,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 19,CB-DEMO-019,I. Ismail Basha,+91 00000 10019,07:57,16:35,Standby,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 21,CB-DEMO-021,S. Baskaran,+91 00000 10021,08:08,16:44,Under Maintenance,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,07:52,16:40,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 23,CB-DEMO-023,M. Lakshmanan,+91 00000 10023,07:46,16:46,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 38,CB-DEMO-038,I. Senthil Nathan,+91 00000 10038,08:02,16:39,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,08:12,16:34,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 41,CB-DEMO-041,K. Ramesh Babu,+91 00000 10041,07:58,16:43,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,07:48,16:34,Active,DEMO DATA
+Kelambakkam,Kelambakkam,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,07:45,16:42,Standby,DEMO DATA
+Kelambakkam Bus Stand,Kelambakkam,BUS 13,CB-DEMO-013,C. Saravanan,+91 00000 10013,07:50,17:00,Active,DEMO DATA
+Kelambakkam Market,Kelambakkam,BUS 13,CB-DEMO-013,C. Saravanan,+91 00000 10013,08:02,16:45,Active,DEMO DATA
+Kilambakkam,Kilambakkam,BUS 21,CB-DEMO-021,S. Baskaran,+91 00000 10021,07:18,17:41,Under Maintenance,DEMO DATA
+Kolapakkam,Kolapakkam,BUS 19,CB-DEMO-019,I. Ismail Basha,+91 00000 10019,07:31,17:05,Standby,DEMO DATA
+Kolapakkam,Kolapakkam,BUS 21,CB-DEMO-021,S. Baskaran,+91 00000 10021,07:42,17:12,Under Maintenance,DEMO DATA
+Kolapakkam,Kolapakkam,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,07:25,17:10,Active,DEMO DATA
+Kolapakkam,Kolapakkam,BUS 38,CB-DEMO-038,I. Senthil Nathan,+91 00000 10038,07:36,17:08,Active,DEMO DATA
+Kolapakkam,Kolapakkam,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,07:46,17:04,Active,DEMO DATA
+Kolapakkam,Kolapakkam,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,07:15,17:16,Standby,DEMO DATA
+Kovalam,Kovalam,BUS 16,CB-DEMO-016,E. Palanisamy,+91 00000 10016,07:44,16:44,Active,DEMO DATA
+Kovalam,Kovalam,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,07:35,16:48,Active,DEMO DATA
+Kovilambakkam,Kovilambakkam,BUS 05,CB-DEMO-005,P. Anbazhagan,+91 00000 10005,07:19,17:27,Active,DEMO DATA
+Koyambedu,Koyambedu,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,06:37,18:09,Active,DEMO DATA
+Koyambedu,Koyambedu,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,06:58,17:49,Active,DEMO DATA
+Koyambedu,Koyambedu,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,06:26,18:22,Active,DEMO DATA
+Koyambedu,Koyambedu,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,07:05,17:38,Active,DEMO DATA
+Koyambedu,Koyambedu,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,06:45,18:07,Active,DEMO DATA
+Koyambedu,Koyambedu,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,06:33,18:04,Under Maintenance,DEMO DATA
+Koyambedu CMBT,Koyambedu,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,06:30,18:15,Active,DEMO DATA
+Madambakkam,Madambakkam,BUS 02,CB-DEMO-002,S. Kumaravel,+91 00000 10002,07:11,17:36,Active,DEMO DATA
+Madambakkam,Madambakkam,BUS 37,CB-DEMO-037,F. Antony Das,+91 00000 10037,07:13,17:34,Active,DEMO DATA
+Madipakkam,Madipakkam,BUS 05,CB-DEMO-005,P. Anbazhagan,+91 00000 10005,07:06,17:41,Active,DEMO DATA
+Madipakkam,Madipakkam,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,07:19,17:32,Active,DEMO DATA
+Maduravoyal,Maduravoyal,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,06:32,18:21,Active,DEMO DATA
+Maduravoyal,Maduravoyal,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,06:22,18:15,Active,DEMO DATA
+Mambakkam,Mambakkam,BUS 41,CB-DEMO-041,K. Ramesh Babu,+91 00000 10041,07:34,17:09,Active,DEMO DATA
+Maraimalai Nagar,Maraimalai Nagar,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,06:28,18:19,Route Under Review,DEMO DATA
+Maraimalai Nagar,Maraimalai Nagar,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,06:15,18:23,Standby,DEMO DATA
+Maraimalai Nagar Bus Stand,Maraimalai Nagar,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,06:05,18:40,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 01,CB-DEMO-001,R. Murugan,+91 00000 10001,07:19,17:21,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 02,CB-DEMO-002,S. Kumaravel,+91 00000 10002,07:36,17:08,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,07:32,17:12,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,07:26,17:00,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 05,CB-DEMO-005,P. Anbazhagan,+91 00000 10005,07:31,17:13,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,07:24,17:04,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,07:39,16:56,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,07:38,17:02,Route Under Review,DEMO DATA
+Medavakkam,Medavakkam,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,07:38,17:08,Active,DEMO DATA
+Medavakkam,Medavakkam,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,07:22,17:08,Route Under Review,DEMO DATA
+Medavakkam,Medavakkam,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,07:30,17:20,Active,DEMO DATA
+Medavakkam Junction,Medavakkam,BUS 10,CB-DEMO-010,T. Karthikeyan,+91 00000 10010,07:20,17:30,Active,DEMO DATA
+Medavakkam Koot Road,Medavakkam,BUS 41,CB-DEMO-041,K. Ramesh Babu,+91 00000 10041,07:10,17:35,Active,DEMO DATA
+Meenambakkam,Meenambakkam,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,06:33,18:00,Active,DEMO DATA
+Meenambakkam,Meenambakkam,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,06:41,17:42,Active,DEMO DATA
+Meenambakkam,Meenambakkam,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,06:28,18:30,Active,DEMO DATA
+Meenambakkam Metro,Meenambakkam,BUS 05,CB-DEMO-005,P. Anbazhagan,+91 00000 10005,06:40,18:10,Active,DEMO DATA
+Mogappair,Mogappair,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,06:08,18:30,Active,DEMO DATA
+Muttukadu,Muttukadu,BUS 16,CB-DEMO-016,E. Palanisamy,+91 00000 10016,07:31,16:58,Active,DEMO DATA
+Muttukadu,Muttukadu,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,07:22,17:01,Active,DEMO DATA
+Nandambakkam,Nandambakkam,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,06:45,17:52,Active,DEMO DATA
+Nandivaram,Nandivaram,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,06:27,18:16,Active,DEMO DATA
+Nanganallur,Nanganallur,BUS 05,CB-DEMO-005,P. Anbazhagan,+91 00000 10005,06:53,17:56,Active,DEMO DATA
+Nanganallur,Nanganallur,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,06:52,17:30,Active,DEMO DATA
+Navalur,Navalur,BUS 01,CB-DEMO-001,R. Murugan,+91 00000 10001,07:54,16:43,Active,DEMO DATA
+Navalur,Navalur,BUS 02,CB-DEMO-002,S. Kumaravel,+91 00000 10002,08:02,16:39,Active,DEMO DATA
+Navalur,Navalur,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,08:08,16:33,Active,DEMO DATA
+Navalur,Navalur,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,07:52,16:30,Active,DEMO DATA
+Navalur,Navalur,BUS 05,CB-DEMO-005,P. Anbazhagan,+91 00000 10005,07:57,16:44,Active,DEMO DATA
+Navalur,Navalur,BUS 06,CB-DEMO-006,V. Rajendran,+91 00000 10006,08:02,16:39,Active,DEMO DATA
+Navalur,Navalur,BUS 07,CB-DEMO-007,A. Sathish Kumar,+91 00000 10007,08:14,16:33,Active,DEMO DATA
+Navalur,Navalur,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,07:54,16:28,Active,DEMO DATA
+Navalur,Navalur,BUS 09,CB-DEMO-009,N. Velmurugan,+91 00000 10009,08:03,16:43,Active,DEMO DATA
+Navalur,Navalur,BUS 10,CB-DEMO-010,T. Karthikeyan,+91 00000 10010,08:08,16:38,Active,DEMO DATA
+Navalur,Navalur,BUS 14,CB-DEMO-014,L. Elumalai,+91 00000 10014,08:12,16:40,Active,DEMO DATA
+Navalur,Navalur,BUS 15,CB-DEMO-015,G. Thirumal,+91 00000 10015,07:55,16:31,Active,DEMO DATA
+Navalur,Navalur,BUS 17,CB-DEMO-017,H. Dhanapal,+91 00000 10017,08:09,16:43,Active,DEMO DATA
+Navalur,Navalur,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,07:48,16:38,Active,DEMO DATA
+Navalur,Navalur,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,08:03,16:28,Active,DEMO DATA
+Navalur,Navalur,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,08:06,16:30,Route Under Review,DEMO DATA
+Navalur,Navalur,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,07:48,16:44,Active,DEMO DATA
+Navalur,Navalur,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,07:52,16:40,Active,DEMO DATA
+Navalur,Navalur,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,08:03,16:34,Active,DEMO DATA
+Navalur,Navalur,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,08:06,16:31,Active,DEMO DATA
+Navalur,Navalur,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,07:54,16:42,Active,DEMO DATA
+Navalur,Navalur,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,07:59,16:37,Active,DEMO DATA
+Navalur,Navalur,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,08:01,16:36,Active,DEMO DATA
+Navalur,Navalur,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,08:12,16:29,Active,DEMO DATA
+Navalur,Navalur,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,07:52,16:45,Standby,DEMO DATA
+Navalur,Navalur,BUS 34,CB-DEMO-034,G. Mohan Raj,+91 00000 10034,08:03,16:39,Active,DEMO DATA
+Navalur,Navalur,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,08:09,16:32,Active,DEMO DATA
+Navalur,Navalur,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,07:49,16:28,Active,DEMO DATA
+Navalur,Navalur,BUS 37,CB-DEMO-037,F. Antony Das,+91 00000 10037,07:59,16:43,Active,DEMO DATA
+Navalur,Navalur,BUS 40,CB-DEMO-040,S. Vinoth Kumar,+91 00000 10040,07:53,16:28,Active,DEMO DATA
+Navalur,Navalur,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,07:58,16:28,Route Under Review,DEMO DATA
+Navalur,Navalur,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,08:04,16:42,Active,DEMO DATA
+Navalur,Navalur,BUS 46,CB-DEMO-046,D. Hariharan,+91 00000 10046,08:09,16:37,Active,DEMO DATA
+Navalur,Navalur,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,07:54,16:33,Under Maintenance,DEMO DATA
+Navalur,Navalur,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,07:56,16:30,Active,DEMO DATA
+Navalur,Navalur,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,08:06,16:46,Active,DEMO DATA
+Navalur Bus Stop,Navalur,BUS 12,CB-DEMO-012,B. Manikandan,+91 00000 10012,07:40,16:50,Standby,DEMO DATA
+Navalur Toll Plaza,Navalur,BUS 11,CB-DEMO-011,J. Arumugam,+91 00000 10011,07:42,16:40,Active,DEMO DATA
+Navalur Toll Plaza,Navalur,BUS 42,CB-DEMO-042,M. Tamilselvan,+91 00000 10042,07:50,16:58,Active,DEMO DATA
+Neelankarai,Neelankarai,BUS 14,CB-DEMO-014,L. Elumalai,+91 00000 10014,07:20,17:40,Active,DEMO DATA
+Neelankarai,Neelankarai,BUS 16,CB-DEMO-016,E. Palanisamy,+91 00000 10016,07:06,17:26,Active,DEMO DATA
+Neelankarai,Neelankarai,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,06:58,17:29,Active,DEMO DATA
+Palavakkam,Palavakkam,BUS 16,CB-DEMO-016,E. Palanisamy,+91 00000 10016,06:53,17:41,Active,DEMO DATA
+Pallavaram,Pallavaram,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,06:46,17:45,Active,DEMO DATA
+Pallavaram,Pallavaram,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,06:41,18:16,Active,DEMO DATA
+Pallavaram Bus Stand,Pallavaram,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,06:45,18:05,Active,DEMO DATA
+Pallavaram Cantonment,Pallavaram,BUS 34,CB-DEMO-034,G. Mohan Raj,+91 00000 10034,06:50,18:00,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 06,CB-DEMO-006,V. Rajendran,+91 00000 10006,07:25,17:22,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 09,CB-DEMO-009,N. Velmurugan,+91 00000 10009,07:28,17:23,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,07:22,17:11,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,07:39,17:02,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,07:32,17:08,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,07:48,16:57,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 34,CB-DEMO-034,G. Mohan Raj,+91 00000 10034,07:14,17:33,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,07:26,16:52,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 46,CB-DEMO-046,D. Hariharan,+91 00000 10046,07:37,17:14,Active,DEMO DATA
+Pallikaranai,Pallikaranai,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,07:30,17:00,Active,DEMO DATA
+Pattabiram Railway Station,Pattabiram,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,05:55,18:55,Active,DEMO DATA
+Peerkankaranai,Peerkankaranai,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,06:37,17:57,Active,DEMO DATA
+Perumbakkam,Perumbakkam,BUS 01,CB-DEMO-001,R. Murugan,+91 00000 10001,07:31,17:09,Active,DEMO DATA
+Perumbakkam,Perumbakkam,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,07:44,16:59,Active,DEMO DATA
+Perumbakkam,Perumbakkam,BUS 10,CB-DEMO-010,T. Karthikeyan,+91 00000 10010,07:32,17:17,Active,DEMO DATA
+Perumbakkam,Perumbakkam,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,07:48,16:56,Active,DEMO DATA
+Perumbakkam,Perumbakkam,BUS 37,CB-DEMO-037,F. Antony Das,+91 00000 10037,07:36,17:09,Active,DEMO DATA
+Perumbakkam,Perumbakkam,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,07:34,16:54,Route Under Review,DEMO DATA
+Perumbakkam,Perumbakkam,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,07:41,17:08,Active,DEMO DATA
+Perungalathur,Perungalathur,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,07:03,17:36,Active,DEMO DATA
+Perungalathur,Perungalathur,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,07:10,17:32,Route Under Review,DEMO DATA
+Perungalathur,Perungalathur,BUS 38,CB-DEMO-038,I. Senthil Nathan,+91 00000 10038,07:11,17:36,Active,DEMO DATA
+Perungalathur,Perungalathur,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,07:20,17:32,Active,DEMO DATA
+Perungalathur Bus Stop,Perungalathur,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,06:25,18:10,Active,DEMO DATA
+Perungudi,Perungudi,BUS 07,CB-DEMO-007,A. Sathish Kumar,+91 00000 10007,07:39,17:11,Active,DEMO DATA
+Perungudi,Perungudi,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,07:31,16:52,Active,DEMO DATA
+Perungudi,Perungudi,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,07:25,17:10,Active,DEMO DATA
+Perungudi,Perungudi,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,07:38,17:01,Active,DEMO DATA
+Perungudi,Perungudi,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,07:30,16:59,Under Maintenance,DEMO DATA
+Perungudi OMR,Perungudi,BUS 15,CB-DEMO-015,G. Thirumal,+91 00000 10015,07:05,17:25,Active,DEMO DATA
+Poonamallee,Poonamallee,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,06:14,18:50,Active,DEMO DATA
+Poonamallee Bus Stand,Poonamallee,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,06:05,18:40,Active,DEMO DATA
+Poonamallee Bypass,Poonamallee,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,06:20,18:35,Active,DEMO DATA
+Porur,Porur,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,06:32,18:10,Active,DEMO DATA
+Porur,Porur,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,06:36,18:00,Active,DEMO DATA
+Porur,Porur,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,06:28,18:34,Active,DEMO DATA
+Porur Junction,Porur,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,06:20,18:20,Active,DEMO DATA
+Porur Toll Plaza,Porur,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,06:20,18:30,Standby,DEMO DATA
+Potheri,Potheri,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,06:18,18:25,Active,DEMO DATA
+Rajakilpakkam,Rajakilpakkam,BUS 02,CB-DEMO-002,S. Kumaravel,+91 00000 10002,07:24,17:22,Active,DEMO DATA
+Ramapuram,Ramapuram,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,06:32,18:06,Active,DEMO DATA
+Ramapuram,Ramapuram,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,06:45,17:55,Active,DEMO DATA
+Ramapuram,Ramapuram,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,06:49,17:45,Active,DEMO DATA
+Rathinamangalam,Rathinamangalam,BUS 19,CB-DEMO-019,I. Ismail Basha,+91 00000 10019,07:18,17:20,Standby,DEMO DATA
+Saidapet,Saidapet,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,06:46,17:42,Active,DEMO DATA
+Saidapet,Saidapet,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,07:01,17:42,Active,DEMO DATA
+Saidapet,Saidapet,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,06:59,17:45,Active,DEMO DATA
+Saidapet,Saidapet,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,07:14,17:26,Active,DEMO DATA
+Saidapet,Saidapet,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,07:10,17:39,Active,DEMO DATA
+Saidapet,Saidapet,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,06:47,17:47,Route Under Review,DEMO DATA
+Saidapet,Saidapet,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,07:10,17:48,Active,DEMO DATA
+Saidapet Bus Stand,Saidapet,BUS 07,CB-DEMO-007,A. Sathish Kumar,+91 00000 10007,07:05,17:50,Active,DEMO DATA
+Saidapet Metro,Saidapet,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,06:20,18:10,Active,DEMO DATA
+Selaiyur,Selaiyur,BUS 01,CB-DEMO-001,R. Murugan,+91 00000 10001,06:56,17:47,Active,DEMO DATA
+Selaiyur,Selaiyur,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,07:21,17:26,Active,DEMO DATA
+Selaiyur,Selaiyur,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,07:12,17:18,Active,DEMO DATA
+Selaiyur,Selaiyur,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,07:27,17:09,Active,DEMO DATA
+Sembakkam,Sembakkam,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,07:27,17:19,Active,DEMO DATA
+Semmancheri,Semmancheri,BUS 06,CB-DEMO-006,V. Rajendran,+91 00000 10006,07:38,17:08,Active,DEMO DATA
+Semmancheri,Semmancheri,BUS 09,CB-DEMO-009,N. Velmurugan,+91 00000 10009,07:40,17:10,Active,DEMO DATA
+Semmancheri,Semmancheri,BUS 10,CB-DEMO-010,T. Karthikeyan,+91 00000 10010,07:44,17:04,Active,DEMO DATA
+Semmancheri,Semmancheri,BUS 46,CB-DEMO-046,D. Hariharan,+91 00000 10046,07:48,17:01,Active,DEMO DATA
+Sholinganallur Junction,Sholinganallur,BUS 11,CB-DEMO-011,J. Arumugam,+91 00000 10011,07:25,17:00,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 01,CB-DEMO-001,R. Murugan,+91 00000 10001,07:42,16:56,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 02,CB-DEMO-002,S. Kumaravel,+91 00000 10002,07:49,16:54,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,07:56,16:46,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,07:39,16:45,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 05,CB-DEMO-005,P. Anbazhagan,+91 00000 10005,07:44,16:59,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 06,CB-DEMO-006,V. Rajendran,+91 00000 10006,07:50,16:53,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 07,CB-DEMO-007,A. Sathish Kumar,+91 00000 10007,08:02,16:46,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,07:42,16:40,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 09,CB-DEMO-009,N. Velmurugan,+91 00000 10009,07:52,16:57,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 10,CB-DEMO-010,T. Karthikeyan,+91 00000 10010,07:56,16:51,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 14,CB-DEMO-014,L. Elumalai,+91 00000 10014,07:59,16:55,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 15,CB-DEMO-015,G. Thirumal,+91 00000 10015,07:45,16:42,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 17,CB-DEMO-017,H. Dhanapal,+91 00000 10017,07:57,16:56,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,07:36,16:51,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,07:51,16:42,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,07:52,16:46,Route Under Review,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,07:35,16:58,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,07:38,16:55,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,07:50,16:47,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,07:52,16:46,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,07:43,16:55,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,07:48,16:49,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,07:47,16:51,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,08:00,16:43,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,07:39,17:00,Standby,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 34,CB-DEMO-034,G. Mohan Raj,+91 00000 10034,07:51,16:52,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 35,CB-DEMO-035,E. Kathiravan,+91 00000 10035,07:59,16:44,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,07:38,16:40,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 37,CB-DEMO-037,F. Antony Das,+91 00000 10037,07:47,16:56,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 40,CB-DEMO-040,S. Vinoth Kumar,+91 00000 10040,07:42,16:42,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 42,CB-DEMO-042,M. Tamilselvan,+91 00000 10042,07:40,17:09,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,07:46,16:41,Route Under Review,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,07:52,16:55,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 46,CB-DEMO-046,D. Hariharan,+91 00000 10046,07:59,16:49,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,07:42,16:46,Under Maintenance,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,07:43,16:45,Active,DEMO DATA
+Sholinganallur Signal,Sholinganallur,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,07:52,17:01,Active,DEMO DATA
+Singaperumal Koil,Singaperumal Koil,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,06:14,18:34,Route Under Review,DEMO DATA
+Siruseri SIPCOT,Siruseri,BUS 12,CB-DEMO-012,B. Manikandan,+91 00000 10012,08:00,16:27,Standby,DEMO DATA
+Siruseri SIPCOT,Siruseri,BUS 42,CB-DEMO-042,M. Tamilselvan,+91 00000 10042,08:10,16:36,Active,DEMO DATA
+Sithalapakkam,Sithalapakkam,BUS 37,CB-DEMO-037,F. Antony Das,+91 00000 10037,07:24,17:21,Active,DEMO DATA
+Sithalapakkam,Sithalapakkam,BUS 41,CB-DEMO-041,K. Ramesh Babu,+91 00000 10041,07:22,17:22,Active,DEMO DATA
+T Nagar,T Nagar,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,06:48,17:58,Active,DEMO DATA
+T Nagar,T Nagar,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,07:03,17:38,Active,DEMO DATA
+T Nagar,T Nagar,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,06:59,17:45,Standby,DEMO DATA
+T Nagar,T Nagar,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,06:56,17:38,Under Maintenance,DEMO DATA
+T Nagar Bus Terminus,T Nagar,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,06:35,17:55,Active,DEMO DATA
+T Nagar Panagal Park,T Nagar,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,06:35,18:00,Route Under Review,DEMO DATA
+Tambaram,Tambaram,BUS 03,CB-DEMO-003,K. Selvaraj,+91 00000 10003,07:09,17:39,Active,DEMO DATA
+Tambaram,Tambaram,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,07:12,17:15,Active,DEMO DATA
+Tambaram,Tambaram,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,07:15,17:22,Active,DEMO DATA
+Tambaram,Tambaram,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,07:24,17:17,Route Under Review,DEMO DATA
+Tambaram,Tambaram,BUS 38,CB-DEMO-038,I. Senthil Nathan,+91 00000 10038,06:58,17:51,Active,DEMO DATA
+Tambaram,Tambaram,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,07:07,17:47,Active,DEMO DATA
+Tambaram Bus Terminus,Tambaram,BUS 01,CB-DEMO-001,R. Murugan,+91 00000 10001,06:45,18:00,Active,DEMO DATA
+Tambaram East,Tambaram,BUS 02,CB-DEMO-002,S. Kumaravel,+91 00000 10002,06:58,17:51,Active,DEMO DATA
+Tambaram East,Tambaram,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,07:01,17:31,Active,DEMO DATA
+Tambaram East,Tambaram,BUS 37,CB-DEMO-037,F. Antony Das,+91 00000 10037,07:01,17:47,Active,DEMO DATA
+Tambaram Sanatorium,Tambaram,BUS 18,CB-DEMO-018,F. Joseph Raj,+91 00000 10018,06:49,17:44,Active,DEMO DATA
+Tambaram West Bus Stop,Tambaram,BUS 37,CB-DEMO-037,F. Antony Das,+91 00000 10037,06:50,18:00,Active,DEMO DATA
+Taramani,Taramani,BUS 07,CB-DEMO-007,A. Sathish Kumar,+91 00000 10007,07:28,17:24,Active,DEMO DATA
+Taramani,Taramani,BUS 26,CB-DEMO-026,A. Ravichandran,+91 00000 10026,07:12,17:25,Active,DEMO DATA
+Taramani,Taramani,BUS 40,CB-DEMO-040,S. Vinoth Kumar,+91 00000 10040,07:07,17:22,Active,DEMO DATA
+Taramani,Taramani,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,06:56,17:58,Active,DEMO DATA
+Taramani,Taramani,BUS 46,CB-DEMO-046,D. Hariharan,+91 00000 10046,07:16,17:38,Active,DEMO DATA
+Thirumullaivoyal,Thirumullaivoyal,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,06:23,18:24,Active,DEMO DATA
+Thiruporur,Thiruporur,BUS 23,CB-DEMO-023,M. Lakshmanan,+91 00000 10023,07:22,17:12,Active,DEMO DATA
+Thiruvanmiyur,Thiruvanmiyur,BUS 08,CB-DEMO-008,D. Prabhakaran,+91 00000 10008,07:20,17:05,Active,DEMO DATA
+Thiruvanmiyur,Thiruvanmiyur,BUS 17,CB-DEMO-017,H. Dhanapal,+91 00000 10017,07:23,17:34,Active,DEMO DATA
+Thiruvanmiyur,Thiruvanmiyur,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,07:26,17:15,Active,DEMO DATA
+Thiruvanmiyur,Thiruvanmiyur,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,07:37,17:02,Active,DEMO DATA
+Thiruvanmiyur,Thiruvanmiyur,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,07:26,17:15,Standby,DEMO DATA
+Thiruvanmiyur,Thiruvanmiyur,BUS 43,CB-DEMO-043,P. Sivakumar,+91 00000 10043,06:45,17:42,Active,DEMO DATA
+Thiruvanmiyur,Thiruvanmiyur,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,07:19,17:12,Under Maintenance,DEMO DATA
+Thiruvanmiyur Besant Avenue,Thiruvanmiyur,BUS 46,CB-DEMO-046,D. Hariharan,+91 00000 10046,07:05,17:50,Active,DEMO DATA
+Thiruvanmiyur MRTS,Thiruvanmiyur,BUS 16,CB-DEMO-016,E. Palanisamy,+91 00000 10016,06:40,17:55,Active,DEMO DATA
+Thoraipakkam,Thoraipakkam,BUS 07,CB-DEMO-007,A. Sathish Kumar,+91 00000 10007,07:51,16:59,Active,DEMO DATA
+Thoraipakkam,Thoraipakkam,BUS 15,CB-DEMO-015,G. Thirumal,+91 00000 10015,07:25,17:03,Active,DEMO DATA
+Thoraipakkam,Thoraipakkam,BUS 17,CB-DEMO-017,H. Dhanapal,+91 00000 10017,07:34,17:21,Active,DEMO DATA
+Thoraipakkam,Thoraipakkam,BUS 34,CB-DEMO-034,G. Mohan Raj,+91 00000 10034,07:26,17:19,Active,DEMO DATA
+Thoraipakkam,Thoraipakkam,BUS 40,CB-DEMO-040,S. Vinoth Kumar,+91 00000 10040,07:18,17:08,Active,DEMO DATA
+Tirusulam Airport Gate,Tirusulam,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,06:30,17:55,Active,DEMO DATA
+Tirusulam Railway Station,Tirusulam,BUS 04,CB-DEMO-004,M. Ganesan,+91 00000 10004,06:20,18:15,Active,DEMO DATA
+Urapakkam,Urapakkam,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,06:39,18:03,Active,DEMO DATA
+Urapakkam,Urapakkam,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,06:58,17:40,Active,DEMO DATA
+Urapakkam,Urapakkam,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,06:45,17:49,Standby,DEMO DATA
+Urapakkam Railway Station,Urapakkam,BUS 21,CB-DEMO-021,S. Baskaran,+91 00000 10021,07:05,17:55,Under Maintenance,DEMO DATA
+Vadapalani,Vadapalani,BUS 27,CB-DEMO-027,D. Venkatesan,+91 00000 10027,06:49,17:55,Active,DEMO DATA
+Vadapalani,Vadapalani,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,06:37,18:10,Active,DEMO DATA
+Vadapalani,Vadapalani,BUS 30,CB-DEMO-030,J. Sekar,+91 00000 10030,06:41,18:03,Active,DEMO DATA
+Vadapalani,Vadapalani,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,06:58,17:53,Active,DEMO DATA
+Vadapalani,Vadapalani,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,06:46,18:00,Standby,DEMO DATA
+Vadapalani,Vadapalani,BUS 47,CB-DEMO-047,N. Pandiyan,+91 00000 10047,06:44,17:51,Under Maintenance,DEMO DATA
+Vadapalani,Vadapalani,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,06:56,18:03,Active,DEMO DATA
+Valasaravakkam,Valasaravakkam,BUS 33,CB-DEMO-033,L. Annamalai,+91 00000 10033,06:33,18:15,Standby,DEMO DATA
+Valasaravakkam,Valasaravakkam,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,06:42,18:18,Active,DEMO DATA
+Vallam,Vallam,BUS 23,CB-DEMO-023,M. Lakshmanan,+91 00000 10023,06:59,17:39,Active,DEMO DATA
+Vandalur,Vandalur,BUS 20,CB-DEMO-020,O. Sundaram,+91 00000 10020,06:51,17:50,Active,DEMO DATA
+Vandalur,Vandalur,BUS 21,CB-DEMO-021,S. Baskaran,+91 00000 10021,07:30,17:27,Under Maintenance,DEMO DATA
+Vandalur,Vandalur,BUS 22,CB-DEMO-022,K. Dinesh Babu,+91 00000 10022,07:12,17:25,Active,DEMO DATA
+Vandalur,Vandalur,BUS 24,CB-DEMO-024,P. Chandrasekar,+91 00000 10024,06:56,17:48,Route Under Review,DEMO DATA
+Vandalur,Vandalur,BUS 38,CB-DEMO-038,I. Senthil Nathan,+91 00000 10038,07:24,17:22,Active,DEMO DATA
+Vandalur,Vandalur,BUS 39,CB-DEMO-039,O. Murali Krishnan,+91 00000 10039,07:33,17:18,Active,DEMO DATA
+Vandalur,Vandalur,BUS 50,CB-DEMO-050,B. Kalaiselvan,+91 00000 10050,07:00,17:32,Standby,DEMO DATA
+Vandalur Bus Stop,Vandalur,BUS 19,CB-DEMO-019,I. Ismail Basha,+91 00000 10019,07:05,17:35,Standby,DEMO DATA
+Velachery,Velachery,BUS 06,CB-DEMO-006,V. Rajendran,+91 00000 10006,07:12,17:36,Active,DEMO DATA
+Velachery,Velachery,BUS 25,CB-DEMO-025,V. Gopalakrishnan,+91 00000 10025,07:10,17:25,Active,DEMO DATA
+Velachery,Velachery,BUS 28,CB-DEMO-028,N. Jayakumar,+91 00000 10028,07:25,17:18,Active,DEMO DATA
+Velachery,Velachery,BUS 29,CB-DEMO-029,T. Ilango,+91 00000 10029,07:21,17:20,Active,DEMO DATA
+Velachery,Velachery,BUS 31,CB-DEMO-031,B. Natarajan,+91 00000 10031,07:33,17:06,Active,DEMO DATA
+Velachery,Velachery,BUS 32,CB-DEMO-032,C. Perumal,+91 00000 10032,07:35,17:11,Active,DEMO DATA
+Velachery,Velachery,BUS 36,CB-DEMO-036,H. Rafiq Ahmed,+91 00000 10036,07:15,17:05,Active,DEMO DATA
+Velachery,Velachery,BUS 44,CB-DEMO-044,V. Mahalingam,+91 00000 10044,07:11,17:21,Route Under Review,DEMO DATA
+Velachery,Velachery,BUS 45,CB-DEMO-045,A. Balamurugan,+91 00000 10045,07:08,17:45,Active,DEMO DATA
+Velachery,Velachery,BUS 46,CB-DEMO-046,D. Hariharan,+91 00000 10046,07:26,17:26,Active,DEMO DATA
+Velachery,Velachery,BUS 48,CB-DEMO-048,T. Subramani,+91 00000 10048,07:16,17:15,Active,DEMO DATA
+Velachery,Velachery,BUS 49,CB-DEMO-049,J. Nagarajan,+91 00000 10049,07:38,17:16,Active,DEMO DATA
+Velachery MRTS,Velachery,BUS 09,CB-DEMO-009,N. Velmurugan,+91 00000 10009,07:05,17:50,Active,DEMO DATA
+Velachery Taramani Link,Velachery,BUS 40,CB-DEMO-040,S. Vinoth Kumar,+91 00000 10040,06:55,17:35,Active,DEMO DATA
+Vijayanagar,Vijayanagar,BUS 09,CB-DEMO-009,N. Velmurugan,+91 00000 10009,07:17,17:37,Active,DEMO DATA

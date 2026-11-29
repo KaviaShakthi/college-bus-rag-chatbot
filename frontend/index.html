@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CampusRide AI – Smart Campus Bus Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="chat_bot.css" />
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-mark"><i data-lucide="bus"></i></span>
+      <span class="brand-name">CampusRide <b>AI</b></span>
+    </div>
+
+    <p class="sidebar-sub">AI Bus Assistant</p>
+
+    <button class="btn-new" id="newChatBtn" type="button">
+      <i data-lucide="plus"></i>
+      New Conversation
+    </button>
+
+    <nav class="nav">
+      <button class="nav-item active" id="navChat" type="button">
+        <i data-lucide="message-square"></i>
+        Bus Assistant
+      </button>
+      <button class="nav-item" id="navRoutes" type="button">
+        <i data-lucide="map-pin"></i>
+        Routes &amp; Stops
+      </button>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="sys-status">
+        <span class="dot" id="statusDot"></span>
+        <div>
+          <strong>System status</strong>
+          <small id="statusText">Assistant online</small>
+        </div>
+      </div>
+      <div class="powered">
+        <i data-lucide="sparkles"></i>
+        Powered by RAG + Groq
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">
+        <i data-lucide="menu"></i>
+      </button>
+      <span class="topbar-brand">CampusRide AI</span>
+      <span class="online-badge" id="onlineBadge">
+        <span class="dot"></span>
+        <span id="onlineText">Online</span>
+      </span>
+    </header>
+
+    <section class="hero" aria-label="Welcome">
+      <div class="hero-copy">
+        <span class="hero-tag">
+          <i data-lucide="zap"></i>
+          CampusRide AI
+        </span>
+        <h1>Your Smart Campus Travel Companion</h1>
+        <p>Ask about buses, routes, stops, timings and drivers in plain language.</p>
+        <svg class="route-line" viewBox="0 0 360 40" aria-hidden="true">
+          <path d="M8 24 C70 4 110 40 170 22 S290 6 352 20" />
+          <circle cx="8" cy="24" r="6" />
+          <circle cx="110" cy="27" r="5" />
+          <circle cx="230" cy="14" r="5" />
+          <circle cx="352" cy="20" r="7" />
+        </svg>
+      </div>
+
+      <div class="hero-tiles">
+        <button type="button" class="tile" data-q="Show buses going to Tambaram.">
+          <i data-lucide="route"></i>
+          <strong>Routes</strong>
+          <small>Where each bus goes</small>
+        </button>
+        <button type="button" class="tile" data-q="Which buses stop at Thoraipakkam?">
+          <i data-lucide="map-pin"></i>
+          <strong>Stops</strong>
+          <small>Find your pickup</small>
+        </button>
+        <button type="button" class="tile" data-q="What is the morning pickup time for BUS 15?">
+          <i data-lucide="clock"></i>
+          <strong>Timings</strong>
+          <small>Pickup &amp; drop</small>
+        </button>
+        <button type="button" class="tile" data-q="Which buses are under maintenance?">
+          <i data-lucide="activity"></i>
+          <strong>Status</strong>
+          <small>Live bus state</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="panel chat" id="chatView">
+      <div class="chat-scroll" id="chatScroll">
+        <div class="messages" id="messages"></div>
+      </div>
+      <div class="suggestions" id="suggestions"></div>
+      <form class="composer" id="chatForm" autocomplete="off">
+        <textarea
+          id="chatInput"
+          rows="1"
+          placeholder="Ask about a bus, stop or route… (Enter to send, Shift+Enter for a new line)"
+          aria-label="Your question"
+        ></textarea>
+        <button class="send" id="sendBtn" type="submit" aria-label="Send message">
+          <i data-lucide="send"></i>
+        </button>
+      </form>
+    </section>
+
+    <section class="panel routes hidden" id="routesView">
+      <h2>Routes &amp; Stops</h2>
+      <p>Pick a shortcut — the answer comes live from the CampusRide AI backend.</p>
+      <div class="route-grid">
+        <button type="button" class="route-card" data-q="Which buses stop at Thoraipakkam?">
+          <i data-lucide="map-pin"></i>
+          Buses stopping at Thoraipakkam
+        </button>
+        <button type="button" class="route-card" data-q="Show buses going to Tambaram.">
+          <i data-lucide="navigation"></i>
+          Buses going to Tambaram
+        </button>
+        <button type="button" class="route-card" data-q="What is the evening drop time for BUS 15?">
+          <i data-lucide="clock"></i>
+          Evening drop for BUS 15
+        </button>
+        <button type="button" class="route-card" data-q="Which buses are under maintenance?">
+          <i data-lucide="wrench"></i>
+          Buses under maintenance
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="chat_bot.js"></script>
+</body>
+</html>
